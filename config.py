@@ -1,0 +1,8 @@
+WAKE_WORD = "jarvis"
+TTS_RATE = 170
+
+# Keys
+GEMINI_API_KEY = "YOUR_API_KEY"
+
+GUI_TITLE = "Jarvis AI Dashboard"
+GUI_GEOMETRY = "800x500"

@@ -1,0 +1,7 @@
+SpeechRecognition==3.10.1
+pyaudio
+pyttsx3==2.90
+pyautogui==0.9.54
+customtkinter
+schedule
+google-generativeai
